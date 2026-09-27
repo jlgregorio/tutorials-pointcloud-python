@@ -1,0 +1,35 @@
+\section*{Introduction}
+
+The use of pointclouds has grown steadily with advances in 3D scanning systems and 3D software. Today, pointclouds are used in many fields, including engineering, construction, cultural heritage preservation, robotics, autonomous systems, extended reality, and geospatial analysis.
+
+These tutorials are intended for anyone wishing to learn the basics of pointcloud processing. Having gone through this learning process during my Ph.D., I hope to share some of the knowledge and practical experience I gained along the way.
+
+The notebooks are designed to make pointcloud processing algorithms easier to understand while remaining reasonably efficient and relying as little as possible on specialized third-party software. Basic knowledge of Python and its main scientific libraries is assumed.
+
+\subsection*{Dependencies}
+
+These tutorials were developed using Python 3.11. All notebooks require NumPy, SciPy, Matplotlib, and JupyterLab. The machine learning notebook additionally requires scikit-learn, while the deep learning one requires PyTorch and PyTorch Geometric.
+
+Most dependencies can be installed using either pip or conda. However, PyTorch and PyTorch Geometric are most easily installed with pip (optionally within a conda environment).
+
+For a standard installation, run:
+\begin{verbatim}
+pip install numpy scipy matplotlib jupyterlab scikit-learn torch torch-geometric
+\end{verbatim}
+
+Then start JupyterLab from a terminal (or Anaconda Prompt) using:
+\begin{verbatim}
+jupyter lab
+\end{verbatim}
+
+\subsection*{Reusing and distributing}
+
+This material is distributed under the \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0 license}. A recommended citation is:
+
+\begin{verbatim}
+@unpublished{gregorio2026tutorials,
+     author={Grégorio, Jean-Loup},
+     title={Tutorials for pointcloud processing in Python},
+     year={2026}
+}
+\end{verbatim}
